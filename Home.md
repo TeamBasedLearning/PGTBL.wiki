@@ -102,7 +102,7 @@ Todo o processo de instalação e contribuição se encontra no documento: https
 
 ### 4.3 Metodologia de desenvolvimento
 
-A metodologia de desenvolvimento é uma mistura da métodologia ágil SCRUM com algumas práticas do XP.
+A metodologia de desenvolvimento será uma mistura da métodologia ágil SCRUM com algumas práticas do XP.
 
 #### 4.3.1 SCRUM
 
