@@ -61,18 +61,105 @@ O objetivo deste trabalho é a gamificação da fase de preparação dessa metod
 
 ### 2.1 Tema
 
+Engajamento para a fase de preparação da metodologia ativa de aprendizado TBL.
 
 ### 2.2 Ações dos jogadores
+
+Como já foi dito na fase de **preparação** o professor irá disponibilizar de artigos, exercícios e livros para estudo que será a preparação para a avaliação, ou seja, os alunos terão esses materiais para se preparar para as próximas fases do TBL;
+
+A gameficação entrará especificamente na lista de exercícios que será disponibilizada pelo professor na ferramenta. Na metodologia temos sessões de TBL na qual será aplicado os três passos citados na introdução: preparação, avaliação e pequeno projeto centrado na aplicação, assim que a sessão for aberta será disponibilizado a lista de exercícios para os alunos responderem, essa lista terá "n" questões estipuladas pelo professor e monitores.
+
+A metodologia é baseada em equipes, ou seja, existe o engajamento do estudante em ajudar a equipe a alcançar o objetivo, que é a aprendizagem. Com isso existirá uma competição para que os grupos de alunos se preparem para as avaliações que irá por vir para que se possa rankear o grupo na disciplina. Ou seja, os alunos irão se preparar para as avaliações ao mesmo tempo que ajuda o grupo a competir pela primeira colocação do rank e ganhar premios além de se classificar no hall da fama da disciplina.
+
 ### 2.3 Regras
+
+1. A cada questão certa respondida pelo membro do grupo, irá somar 3 pontos para o grupo.
+2. A cada questão errada respondida pelo membro do grupo, irá subtrair 1 ponto do grupo.
+3. A lista de exercício terá 10 questões randomicas de 'n' questões criadas e essas poderão ser resetadas ao final da lista para que se possa sortear mais 10 questões e assim acumular pontos para a equipe.
+4. Os grupos poderão acumular pontos até a finalização da sessão de TBL, ou seja, os grupos poderão continuar pontuando mesmo depois de realizar as avaliações.
+5. No dashboard de cada equipe terá quantos pontos cada membro contribuiu para a equipe e não irá mostrar a pontuação das outras equipes.
+6. Ao final da sessão de TBL será bonificada a equipe que tiver mais pontos.
+
 ### 2.4 Mecânicas e Técnicas
+
+IMAGEM OCTALYSIS PARA O CONTEXTO DO PGTBL.
+
+
+
+#### 2.4.1 Significado Épico e Chamado:
+
+Para esse Core Drive será aplicado a técnica de Narrativa para engajar os usuários a conhecerem o software e será aplicado junto com o Core Drive Imprevisibilidade e Curiosidade.
+
+Criaremos uma narrativa interessante que desperta o sentimento de que o usuário irá fazer parte de algo maior que ele, por exemplo herois que adquirem conhecimento de forma compartilhada e colaborativa, isso será inserido no vídeo na fase de Descoberta que será falado mais a diante.
+
+#### 2.4.2 Desenvolvimento e Realização:
+
+#### 2.4.3 Capacitação da Criatividade e Feedback
+
+#### 2.4.4 Propriedade e Posse
+
+#### 2.4.5 Influência Social e Relacionamentos
+
+#### 2.4.6 Escassez e Impaciência
+
+#### 2.4.7 Imprevisibilidade e Curiosidade
+
+#### 2.4.8 Perda e Evitação
+
 ### 2.5 Sistema de Recompensas
 
-## 3. Fases da Gameficação
+O professora dará um peso para essa fase de preparação, ou seja, o grupo que conseguir mais pontos irá ganhar uma pontuação extra na média final da sessão de TBL.
+
+No dashboard terá um sistema de badges que a equipe pode conseguir conquistar ao longo da sessão, isso irá ficar registrado no Hall da Fama caso a equipe consiga se classificar para isso. As badges podem ser positivas ou negativas.
+
+Badges positivas:
+
+* Badges Equipe engajada: equipe conseguiu ultrapassar os (100*numero_de_membros) pontos.
+* Badges Equipe unida: todos os membros com uma média de pontos iguais.
+* Badges Equipe campeã: A equipe conseguiu se manter no top 3 durante toda a disciplina.
+
+Badges negativas:
+
+* Badges Equipe Migué: até o final da sessão de TBL a equipe não conseguiu alcançar os (100*numero_de_membros) pontos.
+* Badges Equipe Desunida: membros da equipe que não estão pontuando para a equipe, ou seja, diferença gritante de pontuação.
+
+## 3. Fases da Gameficação (Jornada)
+
+De acordo com [Yu-kai Chou](https://yukaichou.com/gamification-expert/) a maioria das pessoas vê o produto ou serviço como uma experiência resumida, ou seja, o produto é bom, ruim, interessante e etc... Isso parece intuitivo, no entento, quando se trata de design de engajamento do usuário, acredita-se que seja um grande erro.
+
+Do ponto de vista da motivação, a interação e a jornada de um usuário com um produto estão em constante evolução. A razão pela qual uma pessoa está usando um produto no primeiro dia geralmente é muito diferente do motivo pelo qual essa pessoa está usando o mesmo produto no dia cem, o objetivo que ela está tentando cumprir é diferente, e até mesmo os recursos que ela vê são diferentes!
+
+Se um produto atrai as pessoas no começo, mas com o passar do tempo se torna entediante e sem inspiração, isso é uma falha no design. Uma maneira melhor de pensar sobre o produto é visualizá-lo como uma jornada do usuário em fases de evolução da percepção ou experiência do produto. Com cada fase, o produto parece ser diferente, em essência, um produto único e diferente.
 
 ### 3.1 Descoberta (Discovery)
+
+Essa fase é mais conhecida como a fase de descoberta, ou seja, é o primeiro contato com que o usuário terá com o software, por exemplo, quando alguém ouve falar sobre o software. A primeira fase da jornada de um jogador começa quando o jogador descobre e aprende sobre seu produto ou serviço.
+
+Para o nosso contexto teremos uma página inicial com informações importantes sobre o software na qual todo mundo terá acesso sem precisar logar ou se cadastrar no sistema, teremos também um vídeo explicando o que é a metodologia ativa de aprendizado TBL e outro explicando como funciona e os benefícios de utilizar a ferramenta PGTBL.
+
+Iremos utilizar o **Core Drive 05: Imprevisibilidade e Curiosidade** para que os usuários fiquem curiosos ao saber o que é o Team Based Learning e como ele pode me ajudar a chegar no objetivo que minha instituição de ensino almeja por meio de uma técnica chamada narrativa do **Core Drive 01: Significo Épico e Chamado**.
+
 ### 3.2 Entrada (Onboarding)
+
+Nessa fase temos o treinamento, ou seja, você treina os usuários para se familiarizarem com as regras do jogo, as opções, a mecânica e os estados de vitória.
+
+De acordo com [Yu-kai Chou](https://yukaichou.com/gamification-expert/) quando os usuários estão aprendendo sobre as etapas do uso de seu produto, eles não querem ler um grande guia para começar, ninguém gosta de ler os manuais. e Não gostam de videos extremamente longos e chatos.
+
+Isso é melhor realizado por meio de um tutorial interativo, mas passo a passo, onde você faz o usuário se comprometer com as Ações Desejadas que você projetou, e recompensando-as com pequenos High-Fives (Técnica de Jogo #17), uma vez que o realizem. Porém não tem como aplicar isso ao nosso caso.
+
+Por esse motivo entraremos com alguns vídeos tutoriais iterativo curtos explicando como funciona o software do ponto de vista dos 3 usuários.
+
 ### 3.3 Dia-a-Dia (Scaffolding)
+
+A terceira fase como o nome já diz é o dia-a-dia do usuário, ou seja, lugar onde o usuário utiliza-se de todas as regras e opções que aprenderam durante a integração para tentar alcançar os objetivos da metodologia e da gameficação.
+
+A fase de Scaffolding é onde os usuários voltam regularmente ou diariamente para realizar ações desejadas repetitivas. É aqui que entra a gameficação em si, já que os pontos serão acumulativos e só serão calculados para gerar o ganhador no final de cada sessão TBL, ou seja, os alunos mesmo depois de realizar as avaliações ainda poderá continuar estudando para gerar pontos para a equipe.
+
+A fase do Scaffolding termina quando os usuários acreditam que tentaram tudo o que seu produto oferece pelo menos uma vez, ou seja, quando passa uma sessão de TBL. Eles agora são um usuário veterano pronto para o jogo final.
+
 ### 3.4 Saída (The Endgame)
+
+O Endgame é quando os jogadores acreditam ter feito tudo o que há para fazer pelo menos uma vez e estão começando a sentir que já não existem estados inexplorados. Isso acontece ao finalizar uma disciplina, os estudantes já terão todo o conhecimento para realizar outras disciplinas utilizando essa metodologia na plataforma.
 
 ## 4. Desenvolvimento
 
