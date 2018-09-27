@@ -16,9 +16,11 @@ Aprendizagem baseada em equipe ou TBL é uma estratégia de ensino aprendizagem 
 
 * **Pequeno projeto centrado na aplicação**: Aplicar todo o conhecimento adquirido em um contexto real do tópico proposto.
 
-Neste trabalho teremos um foco maior na gameficação da metodologia TBL, mais especificamente na parte de preparação dessa metodologia.
+Já a gamificação é a habilidade de derivar todos os elementos divertidos e envolventes encontrados em jogos e aplicá-los a atividades reais ou produtivas.
 
-A gamificação é a habilidade de derivar todos os elementos divertidos e envolventes encontrados em jogos e aplicá-los a atividades reais ou produtivas.
+
+
+Neste trabalho teremos um foco maior na gameficação da metodologia TBL, mais especificamente na parte de preparação dessa metodologia. Porém a metodologia TBL já por si só apresenta alguns conceitos relacionados ao framework Octalysis. Este é um Framework criado por [Yu-kai Chou](https://yukaichou.com/gamification-expert/) após mais de 10 anos de pesquisa e estudo da Gamification.
 
 ### 1.2 Objetivo
 
@@ -84,27 +86,61 @@ A metodologia é baseada em equipes, ou seja, existe o engajamento do estudante 
 
 IMAGEM OCTALYSIS PARA O CONTEXTO DO PGTBL.
 
+Abaixo será especificado os 8 principais motores da motivação humana. O design focado no humano utiliza esses 8 drives essenciais para motivar os usuários a realizar uma ação. E como eles serão aplicados ao nosso contexto.
 
+Os core drives do lado esquerdo da ocalysis estão associados à lógica, cálculos e propriedade, são motivadores extrínsecos, ou seja, o usuário é motivado por que deseja obter algo:
 
+* [Desenvolvimento e Realização](#2.4.2)
+* [Propriedade e Posse](#2.4.4)
+* [Escassez e Impaciência](#2.4.6)
+
+<a name="2.4.1"></a>
 #### 2.4.1 Significado Épico e Chamado:
+
+Significado Épico e Chamado é o Core Drive, no qual o usuário acredita estar fazendo algo maior do que ele ou que foi "escolhido" para fazer algo importante.
 
 Para esse Core Drive será aplicado a técnica de Narrativa para engajar os usuários a conhecerem o software e será aplicado junto com o Core Drive Imprevisibilidade e Curiosidade.
 
 Criaremos uma narrativa interessante que desperta o sentimento de que o usuário irá fazer parte de algo maior que ele, por exemplo herois que adquirem conhecimento de forma compartilhada e colaborativa, isso será inserido no vídeo na fase de Descoberta que será falado mais a diante.
 
+<a name="2.4.2"></a>
 #### 2.4.2 Desenvolvimento e Realização:
+
+Desenvolvimento e Realização é o impulso interno de progredir, desenvolver habilidades e, eventualmente, superar desafios.
+
+Esse será o principal Core Drive aplicado a TBL que terá como base Rank, Hall da Fama, Badges e pontuações.
 
 #### 2.4.3 Capacitação da Criatividade e Feedback
 
+O fortalecimento da criatividade e feedback é quando os usuários estão engajados em um processo criativo em que precisam descobrir as coisas repetidas vezes e tentar combinações diferentes.
+
+Aqui entra no fato dos estudantes terem uma gama de exercícios para resolver e que esses de forma aleatória e de 10 em 10 pode gerar pontuações para a equipe, fazendo com que o usuário faça repetidas vezes os exercícios fixando o conteúdo. Além de que na fase de avaliações em grupo que será respondida por meio de raspadinhas o grupo terá um feedback imediato da sua resposta.
+
 #### 2.4.4 Propriedade e Posse
+
+Esta é a unidade em que os usuários são motivados porque sentem que possuem algo, ou seja, eles se sentem dono de algo e quer melhora-lo constantemente. Além de ser o principal impulsionador do desejo de acumular riqueza.
+
+Esse Core drive não se aplica muito ao nosso projeto, já que o conhecimento não é algo material que se pode tomar posse.
 
 #### 2.4.5 Influência Social e Relacionamentos
 
+Esse impulso incorpora todos os elementos sociais que impulsionam as pessoas, incluindo: orientação, aceitação, respostas sociais, companheirismo, bem como competição e inveja.
+
+Para o projeto será feito competições entre equipes de uma mesma disciplina, quando você faz parte de um grupo que está engajado a alcançar um objetivo, você se torna levado a alcançar o mesmo nível que eles estudando e responder a lista de exercício para acumular pontos a sua equipe e ajudar nas avaliaçôes que se segue.
+
 #### 2.4.6 Escassez e Impaciência
+
+Este é o desejo de querer algo porque você não pode ter.
+
+Esse Core não se aplica ao nosso contexto.
 
 #### 2.4.7 Imprevisibilidade e Curiosidade
 
+Geralmente, esta é uma tentativa inofensiva de querer descobrir o que acontecerá a seguir. Para o nosso caso será utilizado esse core na fase de descoberta para gerar curiosidade aos usuários sobre o que é o TBL e quais os benefícios de se utilizar ele no seu ambiénte acadêmico.
+
 #### 2.4.8 Perda e Evitação
+
+Este impulso central baseia-se na evitação de algo negativo acontecendo. Esse core será utilizado na pontuação negativa ao errar uma questão da lista de exercícios, fazendo com que o membro do grupo não queira prejudicar o mesmo perdendo ponto e o engaje a estudar antes de responder a lista de exercício. 
 
 ### 2.5 Sistema de Recompensas
 
