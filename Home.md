@@ -60,7 +60,8 @@ O objetivo deste trabalho é a gamificação da fase de preparação dessa metod
 ## 2. Estrutura da Gameficação
 
 ### 2.1 Tema
-### 2.2 Canvas
+
+
 ### 2.2 Ações dos jogadores
 ### 2.3 Regras
 ### 2.4 Mecânicas e Técnicas
@@ -129,6 +130,6 @@ A arquitetura do software é baseada no padrão arquitetura MVT do Framework Dja
 
 O projeto será implementado utilizando o framework Django na versão 2.0. O django utiliza-se do MVT (Model-View-Template) como uma adaptação do MVC (Model-View-Controller), o que muda é que a view do MVC virou template do MVT e a controller do MVC virou view do MVT, nas views utilizaremos as Classe Based Views. Esse framework fará comunicação com o banco de dados Postgresql e o servidor nginx.
 
-O processo de Deploy é apresentado na imagem a seguir.
+O deploy da aplicação não será realizado, pois como se trata de um trabalho de conclusão de curso até a apresentação do TCC 2 não pode haver código de outras pessoas no repositório oficial, onde foi implementado um processo de integração contínua e deploy contínuo. Porém assim que finalizado o TCC será feito um merge das modificações desse fork e colocadas no ar junto das outras funcionalidades do software.
 
-![devops](https://user-images.githubusercontent.com/14116020/45258237-c2365700-b38a-11e8-96fb-3ca11baa5a45.png)
+Para mais informações do software acesse: https://victorarnaud.github.io/PGTBL/
