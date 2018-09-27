@@ -1,5 +1,13 @@
 # Plano de Gameficação
 
+## Histórico de Revisão
+
+| Data | Versão | Descrição | Autores |
+| ---  |  ---   |  ---  |  ---  |
+|23/09/2018|0.0.1|Criação do documento|Mariana Mendes|
+|23/09/2018|0.0.2|Adição do tópicos 1 e 2|Mariana Mendes|
+|26/09/2018|0.0.2|Adição dos tópicos 3, 4 e 5|Victor Arnaud|
+
 ## Sumário
 
 * [Introdução](#introducao)
