@@ -2,31 +2,35 @@
 
 ## 1. Introdução
 
-### 1.1. Contexto
+### 1.1 Contexto
 
 O mercado de engenharia exige algumas competências que devem ser enfatizadas, entre elas destacam-se: capacidade de trabalho em equipe, análise de dados, resolução de problemas reais. As metodologias ativas de aprendizagem tem como objetivo preencher essas lacunas que o mercado exige dos alunos, entre elas temos o “Team-Base Learning” (TBL) que é uma metodologia de aprendizagem colaborativa e o “Problem-Based Learning” (PBL) que é mais focada na resolução de problemas complexos com um toque ainda na abordagem pedagógica de ensino tradicional.
 
 A abordagem de aprendizado baseada em problema ou PBL é uma abordagem pedagógica dentro dos paradigmas de aprendizagem construtiva e social, pelo qual os alunos colaboram para resolver problemas específicos e complexos com ajuda de seminários e aulas. Já o TBL implementa o construtivismo que dá ênfase no papel do aluno como mestre de suas próprias experiências educacionais. Eles saem de agente passivo do conhecimento para um agente ativo.
 
-Neste trabalho teremos um foco maior na metodologia TBL.
+Aprendizagem baseada em equipe ou TBL é uma estratégia de ensino aprendizagem colaborativa que se concentra em um ciclo de três passos:
 
-### 1.2. Objetivo
+* **Preparação**: Basicamente a(o) professor(a) irá disponibilizar de artigos, exercícios e livros para estudo que será a preparação para a avaliação;
 
-O objetivo deste trabalho é  gamificação da fase de preparação dessa metodologia ativa de aprendizado com foco na ferramenta PGTBL para engajar os estudantes a se prepararem para as avaliações que se segue na metodologia. Temos como objetivos específicos:
+* **Avaliações em classe**: A primeira avaliação é individual e a segunda em grupo para testar o conhecimento adquirido na preparação cada um com seu respectivo peso;
+
+* **Pequeno projeto centrado na aplicação**: Aplicar todo o conhecimento adquirido em um contexto real do tópico proposto.
+
+Neste trabalho teremos um foco maior na gameficação da metodologia TBL, mais especificamente na parte de preparação dessa metodologia.
+
+A gamificação é a habilidade de derivar todos os elementos divertidos e envolventes encontrados em jogos e aplicá-los a atividades reais ou produtivas.
+
+### 1.2 Objetivo
+
+O objetivo deste trabalho é a gamificação da fase de preparação dessa metodologia ativa de aprendizado com foco na ferramenta PGTBL para engajar os estudantes a se prepararem para as avaliações que se segue na metodologia. Temos como objetivos específicos:
 
 * Estudar o contexto do Team Based Learning;
 * Especificar os requisitos da gamificação;
 * Desenvolver a gameficação.
 
-## 2. Público-alvo
+### 1.3 Público-alvo
 
-### 2.1. Visão Geral
-
-Este sistema tem como objetivo inovar a forma como as escolas/universidades ensinam seus alunos através do TBL, fazendo com que eles tenham uma preparação mais adequada por meio de gameficação para atuar no mercado, tendo a participação ativa dos alunos e aprimorando seu trabalho em equipe.
-
-### 2.2. Perfil dos Jogadores
-
-### 2.2.1. Usuário professor
+#### 1.3.1 Usuário professor
 
 | | |
 |-|-|
@@ -35,7 +39,7 @@ Este sistema tem como objetivo inovar a forma como as escolas/universidades ensi
 |**Critérios:**|Permite que os alunos possam aprender de uma maneira mais ativa e colaborativa.|
 |**Envolvimento:**|Alto|
 
-### 2.2.2. Usuário monitor
+#### 1.3.2 Usuário monitor
 
 | | |
 |-|-|
@@ -44,7 +48,7 @@ Este sistema tem como objetivo inovar a forma como as escolas/universidades ensi
 |**Critérios:**|Permite que os alunos possam aprender de uma maneira mais ativa e colaborativa.|
 |**Envolvimento:**|Médio|
 
-### 2.2.3. Usuário aluno
+#### 1.3.3 Usuário aluno
 
 | | |
 |-|-|
@@ -53,30 +57,28 @@ Este sistema tem como objetivo inovar a forma como as escolas/universidades ensi
 |**Critérios:**|Aprender as disciplinas e se sentir preparado para atuar no mercado.|
 |**Envolvimento:**|Alto|
 
-## 3. Definição do Tema da Gamificação
+## 2. Estrutura da Gameficação
 
-### 3.1. Canvas
-### 3.2. Ações dos jogadores
-### 3.3. Atividades
-### 3.4. Ações
-### 3.5. Técnicas
+### 2.1 Tema
+### 2.2 Canvas
+### 2.2 Ações dos jogadores
+### 2.3 Regras
+### 2.4 Mecânicas e Técnicas
+### 2.5 Sistema de Recompensas
 
-## 4. Jornada
-### 4.1. Fases da gamificação
-### 4.2. descoberta
-### 4.3. entrada
-### 4.4. dia-a-dia
-### 4.5. saída
-### 4.6. Regras
-### 4.7. Recompensas
+## 3. Fases da Gameficação
 
-## 5. Desenvolvimento
+### 3.1 Descoberta (Discovery)
+### 3.2 Entrada (Onboarding)
+### 3.3 Dia-a-Dia (Scaffolding)
+### 3.4 Saída (The Endgame)
 
-### 5.1. Conteúdo e Multimídia
-### 5.2. Sistema Infra e ferramentas, linguagens...)
+## 4. Desenvolvimento
 
-## 6. Deploy
+### 4.1 Definição das Ferramentas, linguagens e Infraestrutura
+### 4.2 Conteúdos multimídia
+### 4.3 Metodologia de desenvolvimento
 
-## 7. Operação assistida
+## 5. Deploy
 
-## 8. Plano de Melhoria
+## 6. Plano de Melhoria
