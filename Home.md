@@ -76,9 +76,53 @@ O objetivo deste trabalho é a gamificação da fase de preparação dessa metod
 ## 4. Desenvolvimento
 
 ### 4.1 Definição das Ferramentas, linguagens e Infraestrutura
+
+#### 4.1.1 Ferramentas
+
+|Ferramenta|Descrição|
+|:--------:|:--------|
+|Git|Ferramenta utilizada para o controle e versionamento do código|
+|GitHub|Plataforma onde será hospedado o repositório do código da aplicação|
+|Zenhub|Plugin para criação do kanban de projeto, e outras ferramentas agil no github|
+|Travis CI|Ferramenta responsável por realizar a integração contínua das funcionalidades realizadas|
+|Codacy|Ferramenta para cobertura de testes e análise estática de código, usado para coletar métricas e melhorar a qualidade do código|
+|Docker|Ferramentas responsáveis por criar um ambientes de desenvolvimento e produção|
+|Octalysis|Framework criado por [Yu-kai Chou](https://yukaichou.com/gamification-expert/) após mais de 10 anos de pesquisa e estudo da Gamification|
+
 ### 4.2 Conteúdos multimídia
+
+Todo conteúdo de multimídia está dentro da pasta static de cada app do django.
+
+![organizacao](https://user-images.githubusercontent.com/14116020/44312142-d6a9b400-a3c9-11e8-91aa-b5efb1d0dd03.png)
+
+### 4.3 Instalação e Contribuição
+
+Todo o processo de instalação e contribuição se encontra no documento: https://victorarnaud.github.io/PGTBL/contribuicao/install/
+
 ### 4.3 Metodologia de desenvolvimento
+
+A metodologia de desenvolvimento é uma mistura da métodologia ágil SCRUM com algumas práticas do XP.
+
+
 
 ## 5. Deploy
 
-## 6. Plano de Melhoria
+A arquitetura do software é baseada no padrão arquitetura MVT do Framework Django
+
+![Arquitetura](https://user-images.githubusercontent.com/14116020/38155355-b1b6269c-344d-11e8-82a2-dcb89ed534f4.png)
+
+1 - O web client (navegador) manda uma requisição para o web server (Nginx) com o protocolo HTTP.
+
+2 - Os arquivos estáticos armazenados no sistema de arquivos, como CSS, JavaScript, Imagens e documentos PDF, podem ser processados diretamente pelo web server (Nginx).
+
+3 - A parte dinâmica é delegada ao servidor de aplicativos WSGI (Web Server Gateway Interface) do django, no caso o gunicorn que é um servidor WSGI para Unix feito em python puro, ele irá converter solicitações HTTP recebidas do servidor em chamadas python em colaboração com o framework django que irá ter um arquivo chamado urls.py que diz ao nginx qual código deverá ser executado de acordo com o path e código HTTP recebido, através de proxy reverso será feito o redirecionamento inicial do Nginx com o servidor da aplicação, ou seja, o proxy reverso irá funcionar como uma ponte de ligação entre o nginx e o django através do gunicorn.
+
+4 - Dentro do django a requisição recebida pelo web server é mapeado para uma view especifica através das urls, a view pede dados a modelo, a model pega os dados do banco de dados postgresql e retorna a view, a view seleciona o template e fornece os dados, com isso o template é preenchido e devolvido a view, a view devolve o template como resposta ao web server.
+
+5 - O web server (nginx) retorna a resposta para o web client (navegador)
+
+O projeto será implementado utilizando o framework Django na versão 2.0. O django utiliza-se do MVT (Model-View-Template) como uma adaptação do MVC (Model-View-Controller), o que muda é que a view do MVC virou template do MVT e a controller do MVC virou view do MVT, nas views utilizaremos as Classe Based Views. Esse framework fará comunicação com o banco de dados Postgresql e o servidor nginx.
+
+O processo de Deploy é apresentado na imagem a seguir.
+
+![devops](https://user-images.githubusercontent.com/14116020/45258237-c2365700-b38a-11e8-96fb-3ca11baa5a45.png)
