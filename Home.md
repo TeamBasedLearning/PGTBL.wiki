@@ -17,6 +17,8 @@ O mercado de engenharia exige algumas competências que devem ser enfatizadas, e
 
 A abordagem de aprendizado baseada em problema ou PBL é uma abordagem pedagógica dentro dos paradigmas de aprendizagem construtiva e social, pelo qual os alunos colaboram para resolver problemas específicos e complexos com ajuda de seminários e aulas. Já o TBL implementa o construtivismo que dá ênfase no papel do aluno como mestre de suas próprias experiências educacionais. Eles saem de agente passivo do conhecimento para um agente ativo.
 
+![tbl](https://user-images.githubusercontent.com/14116020/36345612-6802041a-1415-11e8-8fc2-21cc84d39553.png)
+
 Aprendizagem baseada em equipe ou TBL é uma estratégia de ensino aprendizagem colaborativa que se concentra em um ciclo de três passos:
 
 * **Preparação**: Basicamente a(o) professor(a) irá disponibilizar de artigos, exercícios e livros para estudo que será a preparação para a avaliação;
@@ -28,6 +30,8 @@ Aprendizagem baseada em equipe ou TBL é uma estratégia de ensino aprendizagem 
 Já a gamificação é a habilidade de derivar todos os elementos divertidos e envolventes encontrados em jogos e aplicá-los a atividades reais ou produtivas.
 
 Neste trabalho teremos um foco maior na gameficação da metodologia TBL, mais especificamente na parte de preparação dessa metodologia. Porém a metodologia TBL já por si só apresenta alguns conceitos relacionados ao framework Octalysis. Este é um Framework criado por [Yu-kai Chou](https://yukaichou.com/gamification-expert/) após mais de 10 anos de pesquisa e estudo da Gamification.
+
+![octalysis](https://user-images.githubusercontent.com/14116020/44881023-a1804a00-ac84-11e8-85fa-ae0525dd4783.png)
 
 ### 1.2 Objetivo
 
