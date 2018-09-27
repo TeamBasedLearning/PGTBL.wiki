@@ -99,11 +99,11 @@ A metodologia é baseada em equipes, ou seja, existe o engajamento do estudante 
 
 ### 2.3 Regras
 
-1. A cada questão certa respondida pelo membro do grupo, irá somar 3 pontos para o grupo.
-2. A cada questão errada respondida pelo membro do grupo, irá subtrair 1 ponto do grupo.
+1. A cada questão certa respondida pelo membro do grupo, irá somar a quantidade de pontos acertadas na questão para o grupo, ou seja, de 1 a 4.
+2. A cada questão errada respondida pelo membro do grupo, irá subtrair 1 ponto do grupo, ou seja, se o aluno não conseguir marcar nenhum ponto na alternativa ele irá diminuir um ponto no grupo.
 3. A lista de exercício terá 10 questões randomicas de 'n' questões criadas e essas poderão ser resetadas ao final da lista para que se possa sortear mais 10 questões e assim acumular pontos para a equipe.
 4. Os grupos poderão acumular pontos até a finalização da sessão de TBL, ou seja, os grupos poderão continuar pontuando mesmo depois de realizar as avaliações.
-5. No dashboard de cada equipe terá quantos pontos cada membro contribuiu para a equipe e não irá mostrar a pontuação das outras equipes.
+5. No dashboard de cada equipe terá quantos pontos cada membro contribuiu para a equipe, e o total de pontos e não irá mostrar a pontuação das outras equipes.
 6. Ao final da sessão de TBL será bonificada a equipe que tiver mais pontos.
 
 ### 2.4 Mecânicas e Técnicas
