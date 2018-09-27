@@ -1,5 +1,14 @@
 # Plano de Gameficação
 
+## Sumário
+
+* [Introdução](#introducao)
+* [Estrutura da Gameficação](#estrutura)
+* [Fases da Gameficação](#jornada)
+* [Desenvolvimento](#desenvolvimento)
+* [Deploy e Arquitetura](#arquitetura)
+
+<a name="introducao"></a>
 ## 1. Introdução
 
 ### 1.1 Contexto
@@ -17,8 +26,6 @@ Aprendizagem baseada em equipe ou TBL é uma estratégia de ensino aprendizagem 
 * **Pequeno projeto centrado na aplicação**: Aplicar todo o conhecimento adquirido em um contexto real do tópico proposto.
 
 Já a gamificação é a habilidade de derivar todos os elementos divertidos e envolventes encontrados em jogos e aplicá-los a atividades reais ou produtivas.
-
-
 
 Neste trabalho teremos um foco maior na gameficação da metodologia TBL, mais especificamente na parte de preparação dessa metodologia. Porém a metodologia TBL já por si só apresenta alguns conceitos relacionados ao framework Octalysis. Este é um Framework criado por [Yu-kai Chou](https://yukaichou.com/gamification-expert/) após mais de 10 anos de pesquisa e estudo da Gamification.
 
@@ -59,7 +66,10 @@ O objetivo deste trabalho é a gamificação da fase de preparação dessa metod
 |**Critérios:**|Aprender as disciplinas e se sentir preparado para atuar no mercado.|
 |**Envolvimento:**|Alto|
 
+<a name="estrutura"></a>
 ## 2. Estrutura da Gameficação
+
+IMAGEM OCTALYSIS PARA O CONTEXTO DO PGTBL.
 
 ### 2.1 Tema
 
@@ -84,15 +94,31 @@ A metodologia é baseada em equipes, ou seja, existe o engajamento do estudante 
 
 ### 2.4 Mecânicas e Técnicas
 
-IMAGEM OCTALYSIS PARA O CONTEXTO DO PGTBL.
-
-Abaixo será especificado os 8 principais motores da motivação humana. O design focado no humano utiliza esses 8 drives essenciais para motivar os usuários a realizar uma ação. E como eles serão aplicados ao nosso contexto.
+Abaixo será especificado os 8 principais motores da motivação humana. O design focado no humano utiliza esses 8 drives essenciais para motivar os usuários a realizar uma ação. Onde eles se localizam no Octalysis e como eles serão aplicados ao nosso contexto.
 
 Os core drives do lado esquerdo da ocalysis estão associados à lógica, cálculos e propriedade, são motivadores extrínsecos, ou seja, o usuário é motivado por que deseja obter algo:
 
 * [Desenvolvimento e Realização](#2.4.2)
 * [Propriedade e Posse](#2.4.4)
 * [Escassez e Impaciência](#2.4.6)
+
+Os core drives no lado direito da Octalysis está relacionado à criatividade, auto-expressão e aspectos sociais. São motivadores intrísecos, ou seja, um usuário não precisa de um recompensa para usa sua criatividade, para conviver com os amigos ou para sentir o suspense da imprevisibilidade, a atividade em si é recompensadora por conta própria.
+
+* [Capacitação da Criatividade e Feedback](#2.4.3)
+* [Influência Social e Relacionamentos](#2.4.5)
+* [Imprevisibilidade e Curiosidade](#2.4.7)
+
+Os Core Drives do topo do Octalysis são motivadores muito positivos.
+
+* [Significado Épico e Chamado](#2.4.1)
+* [Desenvolvimento e Realização](#2.4.2)
+* [Capacitação da Criatividade e Feedback](#2.4.3)
+
+Os Core Drives da parte de baixo são mais motivadores negativos.
+
+* [Escassez e impaciência](#2.4.6)
+* [Imprevisibilidade e curiosidade](#2.4.7)
+* [Perda e Evitação](#2.4.8)
 
 <a name="2.4.1"></a>
 #### 2.4.1 Significado Épico e Chamado:
@@ -159,6 +185,7 @@ Badges negativas:
 * Badges Equipe Migué: até o final da sessão de TBL a equipe não conseguiu alcançar os (100*numero_de_membros) pontos.
 * Badges Equipe Desunida: membros da equipe que não estão pontuando para a equipe, ou seja, diferença gritante de pontuação.
 
+<a name="jornada"></a>
 ## 3. Fases da Gameficação (Jornada)
 
 De acordo com [Yu-kai Chou](https://yukaichou.com/gamification-expert/) a maioria das pessoas vê o produto ou serviço como uma experiência resumida, ou seja, o produto é bom, ruim, interessante e etc... Isso parece intuitivo, no entento, quando se trata de design de engajamento do usuário, acredita-se que seja um grande erro.
@@ -197,6 +224,7 @@ A fase do Scaffolding termina quando os usuários acreditam que tentaram tudo o 
 
 O Endgame é quando os jogadores acreditam ter feito tudo o que há para fazer pelo menos uma vez e estão começando a sentir que já não existem estados inexplorados. Isso acontece ao finalizar uma disciplina, os estudantes já terão todo o conhecimento para realizar outras disciplinas utilizando essa metodologia na plataforma.
 
+<a name="desenvolvimento"></a>
 ## 4. Desenvolvimento
 
 ### 4.1 Definição das Ferramentas, linguagens e Infraestrutura
@@ -235,6 +263,7 @@ No SCRUM utilizaremos histórias de usuário granularizadas com critérios de ac
 
 Como práticas do XP apenas adotaremos a Integração continua e a refatoração.
 
+<a name="arquitetura"></a>
 ## 5. Deploy e Arquitetura
 
 ### 5.1 Arquitetura
@@ -243,15 +272,15 @@ A arquitetura do software é baseada no padrão arquitetura MVT do Framework Dja
 
 ![Arquitetura](https://user-images.githubusercontent.com/14116020/38155355-b1b6269c-344d-11e8-82a2-dcb89ed534f4.png)
 
-1 - O web client (navegador) manda uma requisição para o web server (Nginx) com o protocolo HTTP.
+* O web client (navegador) manda uma requisição para o web server (Nginx) com o protocolo HTTP.
 
-2 - Os arquivos estáticos armazenados no sistema de arquivos, como CSS, JavaScript, Imagens e documentos PDF, podem ser processados diretamente pelo web server (Nginx).
+* Os arquivos estáticos armazenados no sistema de arquivos, como CSS, JavaScript, Imagens e documentos PDF, podem ser processados diretamente pelo web server (Nginx).
 
-3 - A parte dinâmica é delegada ao servidor de aplicativos WSGI (Web Server Gateway Interface) do django, no caso o gunicorn que é um servidor WSGI para Unix feito em python puro, ele irá converter solicitações HTTP recebidas do servidor em chamadas python em colaboração com o framework django que irá ter um arquivo chamado urls.py que diz ao nginx qual código deverá ser executado de acordo com o path e código HTTP recebido, através de proxy reverso será feito o redirecionamento inicial do Nginx com o servidor da aplicação, ou seja, o proxy reverso irá funcionar como uma ponte de ligação entre o nginx e o django através do gunicorn.
+* A parte dinâmica é delegada ao servidor de aplicativos WSGI (Web Server Gateway Interface) do django, no caso o gunicorn que é um servidor WSGI para Unix feito em python puro, ele irá converter solicitações HTTP recebidas do servidor em chamadas python em colaboração com o framework django que irá ter um arquivo chamado urls.py que diz ao nginx qual código deverá ser executado de acordo com o path e código HTTP recebido, através de proxy reverso será feito o redirecionamento inicial do Nginx com o servidor da aplicação, ou seja, o proxy reverso irá funcionar como uma ponte de ligação entre o nginx e o django através do gunicorn.
 
-4 - Dentro do django a requisição recebida pelo web server é mapeado para uma view especifica através das urls, a view pede dados a modelo, a model pega os dados do banco de dados postgresql e retorna a view, a view seleciona o template e fornece os dados, com isso o template é preenchido e devolvido a view, a view devolve o template como resposta ao web server.
+* Dentro do django a requisição recebida pelo web server é mapeado para uma view especifica através das urls, a view pede dados a modelo, a model pega os dados do banco de dados postgresql e retorna a view, a view seleciona o template e fornece os dados, com isso o template é preenchido e devolvido a view, a view devolve o template como resposta ao web server.
 
-5 - O web server (nginx) retorna a resposta para o web client (navegador)
+* O web server (nginx) retorna a resposta para o web client (navegador)
 
 O projeto será implementado utilizando o framework Django na versão 2.0. O django utiliza-se do MVT (Model-View-Template) como uma adaptação do MVC (Model-View-Controller), o que muda é que a view do MVC virou template do MVT e a controller do MVC virou view do MVT, nas views utilizaremos as Classe Based Views. Esse framework fará comunicação com o banco de dados Postgresql e o servidor nginx.
 
