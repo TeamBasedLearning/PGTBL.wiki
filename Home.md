@@ -27,6 +27,8 @@ Aprendizagem baseada em equipe ou TBL é uma estratégia de ensino aprendizagem 
 
 * **Pequeno projeto centrado na aplicação**: Aplicar todo o conhecimento adquirido em um contexto real do tópico proposto.
 
+A passo de avaliação em pares e apelações são opcionais por isso não compôem os 3 passos principais do TBL.
+
 Já a gamificação é a habilidade de derivar todos os elementos divertidos e envolventes encontrados em jogos e aplicá-los a atividades reais ou produtivas.
 
 Neste trabalho teremos um foco maior na gameficação da metodologia TBL, mais especificamente na parte de preparação dessa metodologia. Porém a metodologia TBL já por si só apresenta alguns conceitos relacionados ao framework Octalysis. Este é um Framework criado por [Yu-kai Chou](https://yukaichou.com/gamification-expert/) após mais de 10 anos de pesquisa e estudo da Gamification.
