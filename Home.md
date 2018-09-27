@@ -182,14 +182,14 @@ No dashboard terá um sistema de badges que a equipe pode conseguir conquistar a
 
 #### 2.5.1 Badges positivas:
 
-* Badges Equipe engajada: equipe conseguiu ultrapassar os (100*numero_de_membros) pontos.
-* Badges Equipe unida: todos os membros com uma média de pontos iguais.
-* Badges Equipe campeã: A equipe conseguiu se manter no top 3 durante toda a disciplina.
+* **Equipe engajada**: equipe conseguiu ultrapassar os (100*numero_de_membros) pontos.
+* **Equipe unida**: todos os membros com uma média de pontos iguais.
+* **Equipe campeã**: A equipe conseguiu se manter no top 3 durante toda a disciplina.
 
 #### 2.5.2 Badges negativas:
 
-* Badges Equipe Migué: até o final da sessão de TBL a equipe não conseguiu alcançar os (100*numero_de_membros) pontos.
-* Badges Equipe Desunida: membros da equipe que não estão pontuando para a equipe, ou seja, diferença gritante de pontuação.
+* **Equipe Migué**: até o final da sessão de TBL a equipe não conseguiu alcançar os (100*numero_de_membros) pontos.
+* **Equipe Desunida**: membros da equipe que não estão pontuando para a equipe, ou seja, diferença gritante de pontuação.
 
 <a name="jornada"></a>
 ## 3. Fases da Gameficação (Jornada)
