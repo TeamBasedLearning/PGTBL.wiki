@@ -103,7 +103,13 @@ Todo o processo de instalação e contribuição se encontra no documento: https
 
 A metodologia de desenvolvimento é uma mistura da métodologia ágil SCRUM com algumas práticas do XP.
 
+#### 4.3.1 SCRUM
 
+No SCRUM utilizaremos histórias de usuário granularizadas com critérios de aceitação para o desenvolvimento do mesmo. Os rituais como daily, retrospectiva e revisão serão feitos porém não documentados e as sprints serão de 1 semana.
+
+#### 4.3.2 XP
+
+Como práticas do XP apenas adotaremos a Integração continua e a refatoração.
 
 ## 5. Deploy
 
