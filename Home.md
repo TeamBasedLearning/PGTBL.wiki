@@ -27,7 +27,7 @@ Aprendizagem baseada em equipe ou TBL é uma estratégia de ensino aprendizagem 
 
 * **Pequeno projeto centrado na aplicação**: Aplicar todo o conhecimento adquirido em um contexto real do tópico proposto.
 
-A passo de avaliação em pares e apelações são opcionais por isso não compôem os 3 passos principais do TBL.
+* **Avaliação em pares**: Essa é a parte em que um colega avalia o desempenho do outro de forma anônima.
 
 Já a gamificação é a habilidade de derivar todos os elementos divertidos e envolventes encontrados em jogos e aplicá-los a atividades reais ou produtivas.
 
