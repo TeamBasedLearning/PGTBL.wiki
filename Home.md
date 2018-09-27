@@ -112,7 +112,9 @@ No SCRUM utilizaremos histórias de usuário granularizadas com critérios de ac
 
 Como práticas do XP apenas adotaremos a Integração continua e a refatoração.
 
-## 5. Deploy
+## 5. Deploy e Arquitetura
+
+### 5.1 Arquitetura
 
 A arquitetura do software é baseada no padrão arquitetura MVT do Framework Django
 
@@ -130,6 +132,10 @@ A arquitetura do software é baseada no padrão arquitetura MVT do Framework Dja
 
 O projeto será implementado utilizando o framework Django na versão 2.0. O django utiliza-se do MVT (Model-View-Template) como uma adaptação do MVC (Model-View-Controller), o que muda é que a view do MVC virou template do MVT e a controller do MVC virou view do MVT, nas views utilizaremos as Classe Based Views. Esse framework fará comunicação com o banco de dados Postgresql e o servidor nginx.
 
+### 5.2 Deploy
+
 O deploy da aplicação não será realizado, pois como se trata de um trabalho de conclusão de curso até a apresentação do TCC 2 não pode haver código de outras pessoas no repositório oficial, onde foi implementado um processo de integração contínua e deploy contínuo. Porém assim que finalizado o TCC será feito um merge das modificações desse fork e colocadas no ar junto das outras funcionalidades do software.
+
+### 5.3 Outras informações
 
 Para mais informações do software acesse: https://victorarnaud.github.io/PGTBL/
