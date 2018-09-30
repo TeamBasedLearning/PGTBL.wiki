@@ -15,6 +15,7 @@
 * [Fases da Gameficação](#jornada)
 * [Desenvolvimento](#desenvolvimento)
 * [Deploy e Arquitetura](#arquitetura)
+* [Infraestrutura de TI](#infraestrutura)
 
 <a name="introducao"></a>
 ## 1. Introdução
@@ -305,3 +306,18 @@ O deploy da aplicação não será realizado, pois como se trata de um trabalho 
 ### 5.3 Outras informações
 
 Para mais informações do software acesse: https://victorarnaud.github.io/PGTBL/
+
+<a name="infraestrutura"></a>
+## 6. Infraestrutura
+
+Para a implantação do sistema é necessário uma infraestrutura de TI com ao menos um servidor para que a aplicação seja executada e acessada pelos alunos e professores.
+
+De acordo com nossas pesquisas a máquina, que será o servidor, deverá ter as seguintes configurações:
+* Número de núcleos: 2
+* RAM: 4 GB
+* Armazenamento: 30 GB
+* Sistema operacional: Ubuntu Server 16.04
+* Transferência: maior que 100GB/mês
+
+Além de uma máquina para ser o servidor da plataforma é necessário um nome de domínio para a aplicação.
+
