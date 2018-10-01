@@ -15,7 +15,7 @@
 * [Estrutura da Gameficação](#estrutura)
 * [Fases da Gameficação](#jornada)
 * [Desenvolvimento](#desenvolvimento)
-* [Deploy e Arquitetura](#arquitetura)
+* [Arquitetura](#arquitetura)
 * [Infraestrutura de TI](#infraestrutura)
 
 <a name="introducao"></a>
