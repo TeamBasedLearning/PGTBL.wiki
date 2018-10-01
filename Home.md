@@ -300,14 +300,6 @@ A arquitetura do software é baseada no padrão arquitetura MVT do Framework Dja
 
 O projeto será implementado utilizando o framework Django na versão 2.0. O django utiliza-se do MVT (Model-View-Template) como uma adaptação do MVC (Model-View-Controller), o que muda é que a view do MVC virou template do MVT e a controller do MVC virou view do MVT, nas views utilizaremos as Classe Based Views. Esse framework fará comunicação com o banco de dados Postgresql e o servidor nginx.
 
-### 5.2 Deploy
-
-O deploy da aplicação não será realizado, pois como se trata de um trabalho de conclusão de curso até a apresentação do TCC 2 não pode haver código de outras pessoas no repositório oficial, onde foi implementado um processo de integração contínua e deploy contínuo. Porém assim que finalizado o TCC será feito um merge das modificações desse fork e colocadas no ar junto das outras funcionalidades do software.
-
-### 5.3 Outras informações
-
-Para mais informações do software acesse: https://victorarnaud.github.io/PGTBL/
-
 <a name="infraestrutura"></a>
 ## 6. Infraestrutura
 
@@ -322,3 +314,6 @@ De acordo com nossas pesquisas a máquina, que será o servidor, deverá ter as 
 
 Além de uma máquina para ser o servidor da plataforma é necessário um nome de domínio para a aplicação.
 
+### 6.1 Outras informações
+
+Para mais informações do software acesse: https://victorarnaud.github.io/PGTBL/
