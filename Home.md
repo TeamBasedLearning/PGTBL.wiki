@@ -55,32 +55,9 @@ O objetivo deste trabalho é a gamificação da fase de preparação dessa metod
 
 ### 1.3 Público-alvo
 
-#### 1.3.1 Usuário professor
+O público alvo principal do software são instituições de ensino que gostariam de melhorar o ensino e sua forma de avaliação.
 
-| | |
-|-|-|
-|**Descrição:**|Pessoas que busca melhorar o ensino e a forma de avaliação das escolas e universidades.|
-|**Responsabilidade:**|Gerenciamento das disciplinas e alunos usando o sistema. O professor também é responsável por criar e gerenciar listas e avaliações. Tem o papel de facilitador dentro da metodologia.|
-|**Critérios:**|Permite que os alunos possam aprender de uma maneira mais ativa e colaborativa.|
-|**Envolvimento:**|Alto|
-
-#### 1.3.2 Usuário monitor
-
-| | |
-|-|-|
-|**Descrição:**|Alunos ou professores que buscam ajudar na aplicação do TBL dentro da plataforma.|
-|**Responsabilidade:**|Gerenciar questões da lista de exercícios, arquivos da disciplina e das sessões de TBL, tirar dúvidas, entre outras.|
-|**Critérios:**|Permite que os alunos possam aprender de uma maneira mais ativa e colaborativa.|
-|**Envolvimento:**|Médio|
-
-#### 1.3.3 Usuário aluno
-
-| | |
-|-|-|
-|**Descrição:**|Pessoas que queiram aprender e se preparar para o mercado de trabalho de forma colaborativa e não competitiva|
-|**Responsabilidade:**|Se preparar e fazer todas as atividades relacionadas ao TBL.|
-|**Critérios:**|Aprender as disciplinas e se sentir preparado para atuar no mercado.|
-|**Envolvimento:**|Alto|
+O público alvo da gamificação são os próprios estudantes.
 
 <a name="estrutura"></a>
 ## 2. Estrutura da Gameficação
@@ -89,7 +66,7 @@ IMAGEM OCTALYSIS PARA O CONTEXTO DO PGTBL.
 
 ### 2.1 Tema
 
-Engajamento para a fase de preparação da metodologia ativa de aprendizado TBL.
+Gamificação da fase de preparação da metodologia ativa de aprendizado TBL.
 
 ### 2.2 Ações dos jogadores
 
@@ -102,11 +79,12 @@ A metodologia é baseada em equipes, ou seja, existe o engajamento do estudante 
 ### 2.3 Regras
 
 1. A cada questão certa respondida pelo membro do grupo, irá somar a quantidade de pontos acertadas na questão para o grupo, ou seja, de 1 a 4.
-2. A cada questão errada respondida pelo membro do grupo, irá subtrair 1 ponto do grupo, ou seja, se o aluno não conseguir marcar nenhum ponto na alternativa ele irá diminuir um ponto no grupo.
+2. A cada questão errada respondida pelo membro do grupo, irá subtrair 2 ponto do grupo, ou seja, se o aluno não conseguir marcar nenhum ponto na alternativa ele irá diminuir um ponto no grupo.
 3. A lista de exercício terá 10 questões randomicas de 'n' questões criadas e essas poderão ser resetadas ao final da lista para que se possa sortear mais 10 questões e assim acumular pontos para a equipe.
 4. Os grupos poderão acumular pontos até a finalização da sessão de TBL, ou seja, os grupos poderão continuar pontuando mesmo depois de realizar as avaliações.
 5. No dashboard de cada equipe terá quantos pontos cada membro contribuiu para a equipe, e o total de pontos e não irá mostrar a pontuação das outras equipes.
 6. Ao final da sessão de TBL será bonificada a equipe que tiver mais pontos.
+7. Durante a sessão a equipe pode ganhar badges positivas e negativas.
 
 ### 2.4 Mecânicas e Técnicas
 
@@ -194,11 +172,11 @@ No dashboard terá um sistema de badges que a equipe pode conseguir conquistar a
 
 * **Equipe engajada**: equipe conseguiu ultrapassar os (100*numero_de_membros) pontos.
 * **Equipe unida**: todos os membros com uma média de pontos iguais.
-* **Equipe campeã**: A equipe conseguiu se manter no top 3 durante toda a disciplina.
+* **Equipe campeã**: Equipe ganhadora na sessão de TBL "X".
 
 #### 2.5.2 Badges negativas:
 
-* **Equipe Migué**: até o final da sessão de TBL a equipe não conseguiu alcançar os (100*numero_de_membros) pontos.
+* **Equipe Migué**: até o final da sessão de TBL a equipe não conseguiu alcançar os (50*numero_de_membros) pontos.
 * **Equipe Desunida**: membros da equipe que não estão pontuando para a equipe, ou seja, diferença gritante de pontuação.
 
 <a name="jornada"></a>
