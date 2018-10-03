@@ -8,6 +8,7 @@
 |23/09/2018|0.0.2|Adição do tópicos 1 e 2|Mariana Mendes|
 |26/09/2018|0.0.3|Adição dos tópicos 3, 4 e 5|Victor Arnaud|
 |30/09/2018|0.0.4|Adição do tópico 6|Laércio Silva|
+|02/10/2018|1.0.0|Finalizando documento e adicionando octalysis do pgtbl|Victor Arnaud|
 
 ## Sumário
 
