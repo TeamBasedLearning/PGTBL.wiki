@@ -62,7 +62,7 @@ O público alvo da gamificação são os próprios estudantes.
 <a name="estrutura"></a>
 ## 2. Estrutura da Gameficação
 
-IMAGEM OCTALYSIS PARA O CONTEXTO DO PGTBL.
+![Octalysis-pgtbl](https://images.zenhubusercontent.com/57576b3fbf93871ccd9c4291/1dea5f4c-2a5b-4471-80fa-6102c58ec22f)
 
 ### 2.1 Tema
 
