@@ -9,6 +9,8 @@
 |26/09/2018|0.0.3|Adição dos tópicos 3, 4 e 5|Victor Arnaud|
 |30/09/2018|0.0.4|Adição do tópico 6|Laércio Silva|
 |02/10/2018|1.0.0|Finalizando documento e adicionando octalysis do pgtbl|Victor Arnaud|
+|04/10/2018|1.0.1|Correções de português|Mariana de Souza Mendes|
+|04/10/2018|1.0.1|Adição do tipo de jogadores|Mariana de Souza Mendes|
 
 ## Sumário
 
@@ -75,13 +77,13 @@ Como já foi dito na fase de **preparação** o professor irá disponibilizar de
 
 A gameficação entrará especificamente na lista de exercícios que será disponibilizada pelo professor na ferramenta. Na metodologia temos sessões de TBL na qual será aplicado os três passos citados na introdução: preparação, avaliação e pequeno projeto centrado na aplicação, assim que a sessão for aberta será disponibilizado a lista de exercícios para os alunos responderem, essa lista terá "n" questões estipuladas pelo professor e monitores.
 
-A metodologia é baseada em equipes, ou seja, existe o engajamento do estudante em ajudar a equipe a alcançar o objetivo, que é a aprendizagem. Com isso existirá uma competição para que os grupos de alunos se preparem para as avaliações que irá por vir para que se possa rankear o grupo na disciplina. Ou seja, os alunos irão se preparar para as avaliações ao mesmo tempo que ajuda o grupo a competir pela primeira colocação do rank e ganhar premios além de se classificar no hall da fama da disciplina.
+A metodologia é baseada em equipes, ou seja, existe o engajamento do estudante em ajudar a equipe a alcançar o objetivo, que é a aprendizagem. Com isso existirá uma competição para que os grupos de alunos se preparem para as avaliações que irá por vir para que se possa rankear o grupo na disciplina. Ou seja, os alunos irão se preparar para as avaliações ao mesmo tempo que ajuda o grupo a competir pela primeira colocação do rank e ganhar prêmios além de se classificar no hall da fama da disciplina.
 
 ### 2.3 Regras
 
 1. A cada questão certa respondida pelo membro do grupo, irá somar a quantidade de pontos acertadas na questão para o grupo, ou seja, de 1 a 4.
 2. A cada questão errada respondida pelo membro do grupo, irá subtrair 2 ponto do grupo, ou seja, se o aluno não conseguir marcar nenhum ponto na alternativa ele irá diminuir um ponto no grupo.
-3. A lista de exercício terá 10 questões randomicas de 'n' questões criadas e essas poderão ser resetadas ao final da lista para que se possa sortear mais 10 questões e assim acumular pontos para a equipe.
+3. A lista de exercício terá 10 questões randômicas de 'n' questões criadas e essas poderão ser resetadas ao final da lista para que se possa sortear mais 10 questões e assim acumular pontos para a equipe.
 4. Os grupos poderão acumular pontos até a finalização da sessão de TBL, ou seja, os grupos poderão continuar pontuando mesmo depois de realizar as avaliações.
 5. No dashboard de cada equipe terá quantos pontos cada membro contribuiu para a equipe, e o total de pontos e não irá mostrar a pontuação das outras equipes.
 6. Ao final da sessão de TBL será bonificada a equipe que tiver mais pontos.
@@ -91,13 +93,13 @@ A metodologia é baseada em equipes, ou seja, existe o engajamento do estudante 
 
 Abaixo será especificado os 8 principais motores da motivação humana. O design focado no humano utiliza esses 8 drives essenciais para motivar os usuários a realizar uma ação. Onde eles se localizam no Octalysis e como eles serão aplicados ao nosso contexto.
 
-Os core drives do lado esquerdo da ocalysis estão associados à lógica, cálculos e propriedade, são motivadores extrínsecos, ou seja, o usuário é motivado por que deseja obter algo:
+Os core drives do lado esquerdo da Octalysis estão associados à lógica, cálculos e propriedade, são motivadores extrínsecos, ou seja, o usuário é motivado por que deseja obter algo:
 
 * [Desenvolvimento e Realização](#2.4.2)
 * [Propriedade e Posse](#2.4.4)
 * [Escassez e Impaciência](#2.4.6)
 
-Os core drives no lado direito da Octalysis está relacionado à criatividade, auto-expressão e aspectos sociais. São motivadores intrísecos, ou seja, um usuário não precisa de um recompensa para usa sua criatividade, para conviver com os amigos ou para sentir o suspense da imprevisibilidade, a atividade em si é recompensadora por conta própria.
+Os core drives no lado direito da Octalysis está relacionado à criatividade, auto-expressão e aspectos sociais. São motivadores intrínsecos, ou seja, um usuário não precisa de um recompensa para usa sua criatividade, para conviver com os amigos ou para sentir o suspense da imprevisibilidade, a atividade em si é recompensadora por conta própria.
 
 * [Capacitação da Criatividade e Feedback](#2.4.3)
 * [Influência Social e Relacionamentos](#2.4.5)
@@ -122,7 +124,7 @@ Significado Épico e Chamado é o Core Drive, no qual o usuário acredita estar 
 
 Para esse Core Drive será aplicado a técnica de Narrativa para engajar os usuários a conhecerem o software e será aplicado junto com o Core Drive Imprevisibilidade e Curiosidade.
 
-Criaremos uma narrativa interessante que desperta o sentimento de que o usuário irá fazer parte de algo maior que ele, por exemplo herois que adquirem conhecimento de forma compartilhada e colaborativa, isso será inserido no vídeo na fase de Descoberta que será falado mais a diante.
+Criaremos uma narrativa interessante que desperta o sentimento de que o usuário irá fazer parte de algo maior que ele, por exemplo heróis que adquirem conhecimento de forma compartilhada e colaborativa, isso será inserido no vídeo na fase de Descoberta que será falado mais a diante.
 
 <a name="2.4.2"></a>
 #### 2.4.2 Desenvolvimento e Realização:
@@ -147,7 +149,7 @@ Esse Core drive não se aplica muito ao nosso projeto, já que o conhecimento n�
 
 Esse impulso incorpora todos os elementos sociais que impulsionam as pessoas, incluindo: orientação, aceitação, respostas sociais, companheirismo, bem como competição e inveja.
 
-Para o projeto será feito competições entre equipes de uma mesma disciplina, quando você faz parte de um grupo que está engajado a alcançar um objetivo, você se torna levado a alcançar o mesmo nível que eles estudando e responder a lista de exercício para acumular pontos a sua equipe e ajudar nas avaliaçôes que se segue.
+Para o projeto será feito competições entre equipes de uma mesma disciplina, quando você faz parte de um grupo que está engajado a alcançar um objetivo, você se torna levado a alcançar o mesmo nível que eles estudando e responder a lista de exercício para acumular pontos a sua equipe e ajudar nas avaliações que se segue.
 
 #### 2.4.6 Escassez e Impaciência
 
@@ -157,7 +159,7 @@ Esse Core não se aplica ao nosso contexto.
 
 #### 2.4.7 Imprevisibilidade e Curiosidade
 
-Geralmente, esta é uma tentativa inofensiva de querer descobrir o que acontecerá a seguir. Para o nosso caso será utilizado esse core na fase de descoberta para gerar curiosidade aos usuários sobre o que é o TBL e quais os benefícios de se utilizar ele no seu ambiénte acadêmico.
+Geralmente, esta é uma tentativa inofensiva de querer descobrir o que acontecerá a seguir. Para o nosso caso será utilizado esse core na fase de descoberta para gerar curiosidade aos usuários sobre o que é o TBL e quais os benefícios de se utilizar ele no seu ambiente acadêmico.
 
 #### 2.4.8 Perda e Evitação
 
@@ -171,14 +173,45 @@ No dashboard terá um sistema de badges que a equipe pode conseguir conquistar a
 
 #### 2.5.1 Badges positivas:
 
-* **Equipe engajada**: equipe conseguiu ultrapassar os (100*numero_de_membros) pontos.
-* **Equipe unida**: todos os membros com uma média de pontos iguais.
-* **Equipe campeã**: Equipe ganhadora na sessão de TBL "X".
+* **Equipe Engajada**: equipe conseguiu ultrapassar os (100*numero_de_membros) pontos.
+* **Equipe Unida**: todos os membros com uma média de pontos iguais.
+* **Equipe Campeã**: Equipe ganhadora na sessão de TBL "X".
 
 #### 2.5.2 Badges negativas:
 
-* **Equipe Migué**: até o final da sessão de TBL a equipe não conseguiu alcançar os (50*numero_de_membros) pontos.
+* **Equipe Esforçada**: até o final da sessão de TBL a equipe não conseguiu alcançar os (50*numero_de_membros) pontos.
 * **Equipe Desunida**: membros da equipe que não estão pontuando para a equipe, ou seja, diferença gritante de pontuação.
+
+
+### 2.6. Tipo de Jogadores:
+
+#### 2.6.1. Exploradores (Explorers):
+
+São conduzidos pela vontade de descobrir o máximo possível sobre o jogo, incluindo desde o mapeamento da área geográfica até a compreensão da mecânica. Eles são curiosos e vão querer entender o porquê e como cumprir um desafio proposto.
+
+É composto por interessados em desvendar todas as possibilidades e porquês do jogo. Por serem curiosos, podem chegar a dedicar-se a estudos ou ao desenvolvimento de habilidades que os ajudem a solucionar desafios específicos. Em sua visão, outros jogadores também adicionam positivamente à experiência, mas não são considerados essenciais. Como fator de diferenciação, valorizam o reconhecimento da comunidade quanto ao grau de conhecimento demonstrado, apresentando duas motivações paralelas: a fuga da realidade e, principalmente, o aprendizado decorrente da atividade. Para esse perfil, o mais importante é a trajetória, e não a conquista.
+
+Como para o TBL é importante estudar e descobrir mais e mais para conseguir uma boa pontuação e assim um bom Bagde, o perfil de Explorador é ideal para esse caso.
+
+
+#### 2.6.2. Conquistadores (Achievers)
+São movidos por objetivos no jogo para se destacar dos outros jogadores, geralmente alguma forma de acumular pontos – sejam eles pontos de experiência, níveis ou mesmo cupons de desconto. Eles serão atraídos por um inventário de badges ou troféus, por exemplo.
+
+Como no jogo há um sistema de pontuação e de bagdes, os jogadores também podem ser motivados por isso.
+
+
+#### 2.6.3. Socializadores (Socialites):
+Estão interessados em pessoas, e no que elas têm a dizer. O jogo é apenas um pano de fundo para socializarem com outros jogadores. Os socializadores são os maiores comentadores de status e os que motivam os desafios em time.
+
+Como é um jogo em equipe e os jogadores precisam socializar na fase em grupo para conseguirem uma pontuação melhor esse perfil também se encaixa no contexto do jogo.
+
+
+### 2.6.4. Composição dos Jogadores:
+* **Exploradores**: 30%
+* **Conquistadores**: 30%
+* **Socializadores**: 40% 
+
+Esse porcentagem foi feita com base em uma pesquisa com os alunos de Medição. Eles atualmente usam o sistema de avaliação semelhante ao do Jogo, o TBL.
 
 <a name="jornada"></a>
 ## 3. Fases da Gameficação (Jornada)
@@ -248,7 +281,7 @@ Todo o processo de instalação e contribuição se encontra no documento: https
 
 ### 4.3 Metodologia de desenvolvimento
 
-A metodologia de desenvolvimento será uma mistura da métodologia ágil SCRUM com algumas práticas do XP.
+A metodologia de desenvolvimento será uma mistura da metodologia ágil SCRUM com algumas práticas do XP.
 
 #### 4.3.1 SCRUM
 
