@@ -11,6 +11,7 @@
 |02/10/2018|1.0.0|Finalizando documento e adicionando octalysis do pgtbl|Victor Arnaud|
 |04/10/2018|1.0.1|Correções de português|Mariana de Souza Mendes|
 |04/10/2018|1.0.1|Adição do tipo de jogadores|Mariana de Souza Mendes|
+|04/10/2018|1.0.2|Atualização de técnicas Black Hat|Luciano Almeida|
 
 ## Sumário
 
@@ -153,9 +154,9 @@ Para o projeto será feito competições entre equipes de uma mesma disciplina, 
 
 #### 2.4.6 Escassez e Impaciência
 
-Este é o desejo de querer algo porque você não pode ter.
+Este é o desejo de querer algo que você não pode ter. Normalmente gera muita ansiedade no jogador por conta de recursos limitados.
 
-Esse Core não se aplica ao nosso contexto.
+Esse Core será aplicado na quantidade de pontos que os jogadores podem receber.
 
 #### 2.4.7 Imprevisibilidade e Curiosidade
 
@@ -164,6 +165,7 @@ Geralmente, esta é uma tentativa inofensiva de querer descobrir o que acontecer
 #### 2.4.8 Perda e Evitação
 
 Este impulso central baseia-se na evitação de algo negativo acontecendo. Esse core será utilizado na pontuação negativa ao errar uma questão da lista de exercícios, fazendo com que o membro do grupo não queira prejudicar o mesmo perdendo ponto e o engaje a estudar antes de responder a lista de exercício. 
+Além disso, esse core drive está presente na vontade do aluno de passar na matéria e evitar que tenha que fazê-la novamente no semestre seguinte.
 
 ### 2.5 Sistema de Recompensas
 
