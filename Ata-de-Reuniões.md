@@ -18,7 +18,7 @@ Durante o final de semana o membro Victor Arnaud fez a maioria das historias soz
 
 ## 24/10
 
-* Presença: Victor Arnaud, Mariana de Souza Mendes, Fábio, Jeferson e Ricardo Canela.
+* Presença: Victor Arnaud, Mariana Mendes, Fábio, Jeferson e Ricardo Canela.
 
 - Discutimos do vídeo sobre de Discovery que já está sendo feito pelo Ricardo e demos um feedback sobre ele. 
 - Fechamos a issue: https://github.com/TeamBasedLearning/PGTBL/issues/2 e criamos uma outra: https://github.com/TeamBasedLearning/PGTBL/issues/8 
