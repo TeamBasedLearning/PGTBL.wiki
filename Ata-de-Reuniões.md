@@ -6,15 +6,24 @@
 
 ## 18/10
 
-* Presença: Victor Arnaud, Mariana Mendes, Luciano Almeida, Ricardo Canela e Laércio.
+* Presença: Victor Arnaud, Mariana Mendes, Luciano Almeida, Ricardo Canela, Fábio e Laércio.
 
 Foi começada as issues dessa sprint, mas infelizmente a internet do gama não ajudou muito e optamos por dividir as issues e deixar para fazer em casa.
 
 ## 22/10 
 ### Ponto de Controle
-* Presença: Victor Arnaud, Luciano Almeida, Ricardo Canela e Laércio.
+* Presença: Victor Arnaud, Luciano Almeida, Ricardo Canela, Fábio e Laércio.
 
 Durante o final de semana o membro Victor Arnaud fez a maioria das historias sozinho e sem informar o resto do time, isso ocasionou uma sobre carga no mesmo e por isso o professor pediu um melhor gerenciamento acima do que estava sendo feito.
 
 ## 24/10
+
+* Presença: Victor Arnaud, Mariana de Souza Mendes, Fábio, Jeferson e Ricardo Canela.
+
+- Discutimos do vídeo sobre de Discovery que já está sendo feito pelo Ricardo e demos um feedback sobre ele. 
+- Fechamos a issue: https://github.com/TeamBasedLearning/PGTBL/issues/2 e criamos uma outra: https://github.com/TeamBasedLearning/PGTBL/issues/8 
+
+- Foi definido os papeis que cada um ficará responsável nessa sprint.
+
+
 
