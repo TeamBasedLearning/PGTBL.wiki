@@ -175,9 +175,12 @@ No dashboard terá um sistema de badges que a equipe pode conseguir conquistar a
 
 #### 2.5.1 Badges positivas:
 
-* **Equipe Engajada**: equipe conseguiu ultrapassar os (100*numero_de_membros) pontos.
-* **Equipe Unida**: todos os membros com uma média de pontos iguais.
-* **Equipe Campeã**: Equipe ganhadora na sessão de TBL "X".
+* **Equipe Engajada**: Grupo conseguiu 500 pontos.
+* **Equipe TOP**:  Grupo conseguiu 1500 pontos.
+* **Equipe TOPSTER**: Grupo conseguir 3000 pontos.
+* **Número Um**: Grupo ficou em primeiro lugar em pelo menos uma sessão de TBL
+* **Campeã**: Grupo ficou em primeiro lugar em todas as sessões.
+* **Equipe Unida**:  O grupo com a média de pontos iguais e a média precisa ser acima de 500 pontos.
 
 #### 2.5.2 Badges negativas:
 
