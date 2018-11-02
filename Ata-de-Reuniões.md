@@ -25,5 +25,15 @@ Durante o final de semana o membro Victor Arnaud fez a maioria das historias soz
 
 - Foi definido os papeis que cada um ficará responsável nessa sprint.
 
+## 31/10
 
+Presença: Victor, Ricardo, Laércio, Mariana, Luciano e Flávio.
 
+- A história de paginação não foi finalizada nessa Sprint. Motivos: A história não era foi tão fácil quanto o esperado e ela não tem tanta prioridade. Decidimos puxar outra história do backlog.
+
+- Mudamos as bagdes.
+
+- Discutimos sobre como vamos fazer o vídeo.
+
+- Discutimos e decidimos o que teria que ficar pronto para o ponto de controle.
+ 
