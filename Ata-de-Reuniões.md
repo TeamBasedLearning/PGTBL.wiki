@@ -4,6 +4,10 @@
 | ---  |  ---   |  ---  |  ---  |
 |22/10/2018|0.0.1|Criação do documento|Mariana Mendes|
 
+## Definições importantes:
+ - Dailys presenciais as quartas ferias.
+ - Presença obrigatória.
+
 ## 18/10
 
 * Presença: Victor Arnaud, Mariana Mendes, Luciano Almeida, Ricardo Canela, Fábio e Laércio.
