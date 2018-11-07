@@ -41,3 +41,9 @@ Presença: Victor, Ricardo, Laércio, Mariana, Luciano e Flávio.
 
 - Discutimos e decidimos o que teria que ficar pronto para o ponto de controle.
  
+## Ponto de Controle - 07/11
+
+Para esse ponto de controle ficaram definidas as seguintes tarefas:
+- Vídeo: https://e.powtoon.com/pub/cc?_ri_=X0Gzc2X=YQpglLjHJlTQGlPzdJbJHMHGSsHPisBICzade45sgMKUrObcCskUmsurmNzgKzfeSfVXtpKX=SSSAT&_ei_=EiwT4nvPqVnq_hUVilXClkY_kQUpYDoINw6eynkL4KDUKPbVfXmup5cFE4yoAWwMc_IFNZmNX-FfIaHkMdBP1-nLeKJOruuIWVTx0bDiBgnf3ZZnjLXMayRw12ASqBuS4iSJJXNlc63_MVME-28mPcTcPjm4SlhbTiaIhXAOaw6uA4_bpypdEDjPITxj8M. (Fábio e Ricardo)
+- Bagdes: Foi arrumado no plano de gamificação as badges, foi definidos a maioria dos ícones que iremos usar, mas não conseguimos finalizar a implementação. (Mariana e Victor Arnaud)
+- Tutorial: Foi implementado o primeiro tutorial que foi pedido para esse ponto de controle para o perfil de aluno. (Luciano e Laércio)
