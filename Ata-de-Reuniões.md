@@ -50,5 +50,8 @@ Para esse ponto de controle ficaram definidas as seguintes tarefas:
 
 ## 14/11 
 
-Foi decidido que não haveria reunião presencial nesse dia e que decidiríamos as coias via hangouts.
+Foi decidido que não haveria reunião presencial nesse dia e que decidiríamos as coisas via hangouts.
+
+- Inicio do desenvolvimento das funcionalidades relacionadas as badges. Prazo: até domingo (18/11) - Victor
+
  
