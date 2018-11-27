@@ -181,6 +181,9 @@ No dashboard terá um sistema de badges que a equipe pode conseguir conquistar a
 * **Número Um**: Grupo ficou em primeiro lugar em pelo menos uma sessão de TBL
 * **Campeã**: Grupo ficou em primeiro lugar em todas as sessões.
 * **Equipe Unida**:  O grupo com a média de pontos iguais e a média precisa ser acima de 500 pontos.
+* **Vice Campeã**: Grupo ficou em segundo lugar na média de pontos
+* **Terceirão**: Grupo ficou em terceiro lugar na média de pontos
+
 
 #### 2.5.2 Badges negativas:
 
